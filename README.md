@@ -229,12 +229,16 @@ python evaluate.py \
 If you use this code, please cite our paper:
 
 ```bibtex
-@inproceedings{wu2026micleargan,
-  title={µClearGAN: A Blurriness Level Guided GAN for Unsupervised Microscopic Image Deblurring},
-  author={Wu, Sixuan and Gaddam, Anika and Adams, Alexander},
-  booktitle={48th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
-  year={2026}
-}
+@INPROCEEDINGS{11836893,
+  author={Wu, Sixuan and Gaddam, Anika and Adams, Alexander T.},
+  booktitle={2026 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)}, 
+  title={$\mu$ClearGAN: A Blurriness Level Guided GAN for Unsupervised Microscopic Image Deblurring}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={8225-8230},
+  keywords={Modeling;Printing;Generators;Conferences;Cells (biology);Microscopy;Computers;Computer vision;Visualization;Equations},
+  doi={10.1109/EMBC60369.2026.11836893}}
 ```
 
 ---
